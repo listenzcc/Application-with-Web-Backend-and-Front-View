@@ -24,7 +24,7 @@ if errorlevel 1 (
     exit /b 1
 )
 
-echo [RUN] python in env [%CONDA_ENV%] -> %PS1%
+echo [RUN] python in env [%CONDA_ENV%]
 powershell -NoProfile -ExecutionPolicy Bypass -File "%PS1%"
 
 echo.
